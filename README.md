@@ -37,7 +37,4 @@ hispano en EE. UU.
 - 📧 lesthros@gmail.com  
 - 📱 +505 8939-6008  
 - 📄 [Ver mi CV](https://github.com/lesthros-lab/Exekiel301901)
-```
-
----
 
